@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VETonline</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo"><img src="logo.png"></div>
+            <nav class="nav-links">
+                <a href="#Inicio">Inicio</a>
+                <a href="#Consultas">Consultas</a>
+                <a href="#Contáctanos">Contáctanos</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="Inicio" class="welcome-section">
+        <h1>Bienvenidos!</h1>
+        <div class="pets-banner">
+            <img src="imagen.png" alt="Mascotas">
+        </div>
+    </section>
+
+    <section id="Consultas" class="mascotas-section">
+        <div class="mascotas-header">
+            <h2 class="title-decor">Mascotas</h2>
+            <button class="btn-ingresar">INGRESAR MASCOTA</button>
+        </div>
+
+        <div class="form-container">
+            <form>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Mascota*</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="tipo"> Gato</label>
+                            <label><input type="radio" name="tipo"> Perro</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre*</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>Apodo*</label>
+                        <input type="text">
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <label>Edad aproximada*</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>Sexo</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>Descripción física*</label>
+                        <input type="text">
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <label>Características</label>
+                        <select>
+                            <option>Color principal</option>
+                        </select>
+                        <a href="#" class="add-link">+ Añadir característica</a>
+                        
+                    </div>
+
+                    <div class="form-group">
+                        <label>Otros/as</label>
+                        <input type="text" placeholder="Características">
+                    </div>
+
+
+                    <div class="form-group">
+                        <label>Fotos</label>
+                        <div class="file-input-wrapper">
+                            <button type="button" class="btn-file">Seleccionar archivo</button>
+                            <span>No se eligió archivo</span>
+                        </div>
+                        <a href="#" class="add-link">+ Añadir foto</a>
+                    </div>
+                    </div>
+
+                <div class="form-footer">
+                    <span class="required-text">Los campos marcados con (*) son obligatorios</span>
+                    <button type="button" class="btn-guardar">GUARDAR</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer id="Contáctanos" class="contact-footer">
+
+        <div class="footer-content">
+            <h3 class="title-decor">Escríbenos!</h3>
+            <p class="lorem-text">Estamos para ayudarte a cuidar de tu mejor amigo. Dejanos tu mensaje.</p>
+            
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="icon-circle"><img src="mail.png"></div>
+                    <div>
+                        <strong>Teléfono</strong>
+                        <span>+54 9 11 5162 0516</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon-circle"><img src="tel.png"></div>
+                    <div>
+                        <strong>Mail</strong>
+                        <span>info@vetonline.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            <p class="copyright">Copyright © 2026 Agustín Gabriel Almazán. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+

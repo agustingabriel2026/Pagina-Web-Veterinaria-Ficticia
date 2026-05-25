@@ -1,0 +1,459 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f3f4f6;
+    color: #333;
+}
+
+
+.title-decor {
+    color: #803ca3;
+    font-size: 24px;
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+}
+
+.title-decor::after {
+    content: "~~~";
+    display: block;
+    font-size: 12px;
+    color: #803ca3;
+    margin-top: -5px;
+    letter-spacing: 2px;
+}
+
+/* --- SECCIÓN 1: HEADER Y BIENVENIDA --- */
+.main-header {
+    background-color: #803ca3;
+    padding: 15px 50px;
+}
+
+.header-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 140px;
+    
+}
+.nav-links a {
+    color: #e0aaff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.welcome-section {
+    background-color: #fff;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.welcome-section h1 {
+    color: #803ca3;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.pets-banner {
+    max-width: 1290px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-bottom: 4px solid #e5e7eb;
+}
+
+.pets-banner img {
+width: 100%;
+height: auto; 
+}
+
+/* --- SECCIÓN 2: MASCOTAS Y FORMULARIO --- */
+.mascotas-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.mascotas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-ingresar {
+    background-color: transparent;
+    color: #00a896;
+    border: 2px solid #00a896;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.form-container {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #4b5563;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: 100%;
+    background-color: #eef2f3;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 15px;
+    font-size: 14px;
+    outline: none;
+    color: #4b5563;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.radio-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.add-link {
+    color: #00a896;
+    text-decoration: none;
+    font-size: 12px;
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.file-input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d5db;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.btn-file {
+    background-color: #f3f4f6;
+    border: none;
+    border-right: 1px solid #d1d5db;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.file-input-wrapper span {
+    font-size: 12px;
+    color: #9ca3af;
+    padding-left: 10px;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.required-text {
+    color: #db2777;
+    font-size: 12px;
+}
+
+.btn-guardar {
+    background-color: #00a896;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-footer {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    margin-top: 60px;
+    background-image: url('footer-bg.png'); 
+    background-size: 100% 100%;       
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    padding: 120px 20px 30px 20px; 
+    color: white;
+}
+
+.footer-content {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-footer .title-decor {
+    color: white;
+    font-size: 28px;
+}
+
+.contact-footer .title-decor::after {
+    color: white;
+}
+
+.lorem-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e0aaff;
+    margin: 20px 0 40px 0;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+}
+
+.icon-circle {
+    background-color: rgba(255, 255, 255, 0.2);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.info-item strong {
+    display: block;
+    font-size: 14px;
+    color: white; 
+}
+
+.info-item span {
+    font-size: 13px;
+    color: #e0aaff;
+}
+
+.footer-divider {
+    border: 0;
+    border-top: 2px solid rgba(255, 255, 255, 0.63);
+    margin-bottom: 20px;
+}
+
+.info-item img {
+    width: 35px;
+    height: 35px;
+}
+
+.copyright {
+    font-size: 11px;
+    color: #ded2f7;
+}
+
+
+@media (max-width: 1024px) {
+    .main-header {
+        padding: 15px 30px; /* Reduce padding lateral del header */
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr); /* Pasa de 3 a 2 columnas */
+        gap: 20px;
+    }
+
+    .contact-info {
+        gap: 30px; /* Acerca los bloques de contacto en el footer */
+    }
+}
+
+/* 📱 CELULARES (Pantallas menores a 768px) */
+@media (max-width: 768px) {
+    /* --- HEADER --- */
+    .main-header {
+        padding: 15px 20px;
+    }
+
+    .header-container {
+        flex-direction: column; /* Apila el logo arriba y el menú abajo */
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 0 10px; /* Centra y equilibra los enlaces del menú */
+        font-size: 15px;
+    }
+
+    /* --- BIENVENIDA --- */
+    .welcome-section h1 {
+        font-size: 28px; /* Texto más chico para que no rompa renglón */
+        padding: 0 15px;
+    }
+
+    /* --- SECCIÓN MASCOTAS Y FORMULARIO --- */
+    .mascotas-header {
+        flex-direction: column; /* Apila el título y el botón ingresar */
+        gap: 15px;
+        text-align: center;
+    }
+
+    .form-container {
+        padding: 25px 20px; /* Menos espacio interno en el contenedor */
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr; /* Todo el formulario a 1 sola columna */
+        gap: 15px;
+    }
+
+    .form-footer {
+        flex-direction: column-reverse; /* Botón arriba, texto aclaratorio abajo */
+        gap: 20px;
+        text-align: center;
+    }
+
+    .btn-guardar {
+        width: 100%; /* El botón ocupa todo el ancho celular */
+    }
+
+    /* --- FOOTER --- */
+    .contact-footer {
+        padding: 80px 20px 30px 20px; /* Reduce espacio superior de la imagen de fondo */
+        background-size: cover; /* Asegura que el fondo cubra bien el espacio */
+    }
+
+    .contact-info {
+        flex-direction: column; /* Apila Teléfono y Mail verticalmente */
+        align-items: center;
+        gap: 20px;
+    }
+
+    .info-item {
+        width: 100%;
+        max-width: 260px; /* Alinea los dos bloques al centro de la pantalla */
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        display: flex;
+        flex-direction: column; /* Alinea los enlaces uno abajo del otro */
+        gap: 12px;             /* Controla el espacio vertical entre ellos */
+        margin-top: 5px;       /* Separa el menú del logo */
+    }
+
+    .nav-links a {
+        margin: 0;             /* Elimina el margen lateral que venía de las PCs */
+        font-size: 14px;       /* Ajusta el tamaño de la letra para celular */
+    }
+    /* --- TÍTULOS Y FUENTES --- */
+    .welcome-section h1 {
+        font-size: 24px; /* Achica el 'Bienvenidos!' para que no ocupe 3 renglones */
+    }
+
+    .title-decor {
+        font-size: 20px; /* Títulos de secciones más proporcionados */
+    }
+
+    /* --- FORMULARIO --- */
+    .form-container {
+        padding: 20px 15px; /* Aprovecha al máximo los bordes de la pantalla */
+    }
+
+    .radio-group {
+        justify-content: space-between; /* Separa bien 'Gato' y 'Perro' en pantallas angostas */
+        padding-right: 20px;
+    }
+
+    /* Input de archivo: apila el botón y el texto 'No se eligió archivo' */
+    .file-input-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+        border-radius: 10px; /* Bordes menos redondeados para que quede bien apilado */
+    }
+
+    .btn-file {
+        border-right: none;
+        border-bottom: 1px solid #d1d5db;
+        padding: 12px;
+    }
+
+    .file-input-wrapper span {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .add-link {
+        text-align: left; /* Queda más natural alineado a la izquierda en pantallas chicas */
+        margin-top: 10px;
+    }
+
+    /* --- FOOTER --- */
+    .contact-footer {
+        padding: 60px 15px 25px 15px;
+    }
+
+    .contact-footer .title-decor {
+        font-size: 24px;
+    }
+
+    .lorem-text {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .info-item {
+        gap: 10px; /* Junta un poquito el ícono del texto de contacto */
+    }
+}
+
