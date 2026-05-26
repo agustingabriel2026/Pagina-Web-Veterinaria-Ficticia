@@ -97,6 +97,5 @@ Atributo alt: Añadir descripciones claras en las imágenes de íconos y logotip
 ```
 Formulario Nativo: El botón principal .btn-guardar está declarado como type="button". Si se requiere procesar el formulario de forma nativa sin JavaScript, debe cambiarse a type="submit".
 ```
-:fa-hand-o-down:
-##Fin. Gracias por ver!!!
-:fa-smile-o::fa-heart::fa-thumbs-o-up:
+##Fin. 
+Gracias por ver!!!
