@@ -1,14 +1,14 @@
-#Documentación Técnica: Proyecto VETonline
+## Documentación Técnica: Proyecto VETonline
 
 ###### Esta documentación detalla la arquitectura, el diseño de la interfaz y la estructura de código del sitio web VETonline.
 
-###1. Información General.
+### 1. Información General.
 
 - Proyecto: VETonline (Plataforma Web Veterinaria).
 - Autor: Agustín Gabriel Almazán.
 - Tecnologías: HTML5, CSS3 (Custom Properties, Flexbox, CSS Grid, Media Queries) Año: 2026.
 
-###2. Arquitectura de Archivos.
+### 2. Arquitectura de Archivos.
 ###### El proyecto utiliza una arquitectura centralizada y simple, ideal para landings de alto rendimiento:
 
 ```
@@ -36,26 +36,26 @@ Un formulario estructurado (<form>) para recolectar datos de las mascotas.
 Pie de Página Informativo (<footer id="Contáctanos">)
 Espacio de conversión y soporte que agrupa los canales de atención (.contact-info), textos corporativos y los derechos de autor legales (.copyright).
 ```
-###4. Sistema de Estilos y Diseño (CSS3).
-######Reset General y Tipografía.
+### 4. Sistema de Estilos y Diseño (CSS3).
+###### Reset General y Tipografía.
 ```
 Se aplica un reset universal básico (*) para eliminar márgenes y paddings por defecto, configurando box-sizing: border-box para asegurar un cálculo preciso del tamaño de los elementos.
 Tipografía principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif (Familia tipográfica legible y corporativa).
 Comportamiento global: scroll-behavior: smooth para transiciones suaves al usar el menú.
 ```
-######Paleta de Colores.
+###### Paleta de Colores.
 ```
 Púrpura Principal (#803ca3): Usado para la identidad, encabezados y fondos institucionales.
 Teal/Verde Azulado (#00a896): Color de acento utilizado para botones de éxito (.btn-guardar), enlaces secundarios y llamadas a la acción.
 Tonos de Fondo (#f3f4f6, #fff): Garantizan contraste y limpieza visual.
 Texto e Indicadores (#333, #4b5563, #db2777): Alta legibilidad. El rosa (#db2777) se reserva para advertencias obligatorias.
 ```
-######Elementos Gráficos por Código.
+###### Elementos Gráficos por Código.
 ```
 Clase .title-decor: Aplica un decorador estilizado debajo de los títulos principales mediante el pseudoelemento ::after, simulando ondas tipográficas (~~~).
 ```
-###5. Componentes Clave.
-######El Formulario de Registro.
+### 5. Componentes Clave.
+###### El Formulario de Registro.
 ```
 El formulario utiliza CSS Grid (.form-grid) configurado en 3 columnas idénticas (repeat(3, 1fr)) con una separación limpia de 25px.
 ```
@@ -72,8 +72,8 @@ $.form-grid {
 Campos de Entrada (input[type="text"], select): Bordes completamente redondeados (border-radius: 20px), sin bordes nativos y con un fondo gris suave (#eef2f3).
 Carga de Archivos (.file-input-wrapper): Maquetado con Flexbox para unificar estéticamente el botón gris de selección nativo con el texto informativo del estado del archivo.
 ```
-###6. Diseño Responsivo (Adaptabilidad).
-######El sitio web cambia dinámicamente su estructura usando Media Queries para ofrecer una experiencia óptima en cualquier dispositivo:
+### 6. Diseño Responsivo (Adaptabilidad).
+###### El sitio web cambia dinámicamente su estructura usando Media Queries para ofrecer una experiencia óptima en cualquier dispositivo:
 | Dispositivos      | Resolucion |
 | --------- | -----:|
 | Pantalla Grande  | 1024px |
@@ -87,15 +87,16 @@ Móviles (max-width: 768px): El menú se apila verticalmente, la cuadrícula del
 Móviles pequeños (max-width: 480px): Los enlaces del menú adoptan una disposición en bloque de una sola columna y los elementos tipo radio se distribuyen uniformemente para evitar errores de selección.
 Escritorio / Pantalla Grande (Más de 1024px): El sitio web se despliega en su máxima extensión visual para aprovechar el espacio horizontal. El menú se alinea horizontalmente y el formulario organiza sus campos en una cuadrícula limpia de 3 columnas.
 ```
-###7. Recomendaciones Técnicas de Mejora.
-######Accesibilidad (WCAG)
+### 7. Recomendaciones Técnicas de Mejora.
+###### Accesibilidad (WCAG)
 ```
 Completar los campos de formulario: Los elementos <input> y <select> carecen de atributos id que los vinculen con sus respectivas etiquetas <label>. Se aconseja añadir id e incorporar el atributo for="" en las etiquetas.
 Atributo alt: Añadir descripciones claras en las imágenes de íconos y logotipos (logo.png, mail.png, tel.png) para los lectores de pantalla.
 ```
-######Optimización y Estructura HTML.
+###### Optimización y Estructura HTML.
 ```
 Formulario Nativo: El botón principal .btn-guardar está declarado como type="button". Si se requiere procesar el formulario de forma nativa sin JavaScript, debe cambiarse a type="submit".
 ```
-##Fin. 
-Gracias por ver!!!
+:point_down:
+## Fin. Gracias por ver!!!
+:thumbsup: :heart: :blush:
