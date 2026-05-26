@@ -1,4 +1,4 @@
-##Documentación Técnica: Proyecto VETonline
+#Documentación Técnica: Proyecto VETonline
 
 ###### Esta documentación detalla la arquitectura, el diseño de la interfaz y la estructura de código del sitio web VETonline.
 
